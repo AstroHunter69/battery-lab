@@ -1,6 +1,6 @@
 # Battery Lab — independent prototype
 
-Original educational Python/browser software inspired by the measurement → parameter extraction → validation workflow in the supplied BatterieIngenieure poster. This is **not their MATLAB software**, is not affiliated with them, and includes no proprietary implementation, data, logo, or artwork. The poster does not establish their algorithms; these are independent design choices.
+Battery Lab is an independent Python and browser project for battery equivalent-circuit fitting and validation. It connects EIS measurements, parameter estimation, and time-domain voltage simulation in one local tool.
 
 ## Setup
 
@@ -65,4 +65,4 @@ Add reproducible parameter-stability checks when the frequency window changes or
 
 No external dataset is required or distributed. `model.py` generates the EIS demo, and `make_examples.py` generates both example CSVs from the same documented 2RC truth with independent noise. To regenerate files locally, run `python make_examples.py`. Generated CSVs are ignored by Git. These are simulations, not laboratory measurements or a CC0 third-party release.
 
-The original software is MIT licensed by the author's decision. Python dependencies retain their own licenses; see [third-party notices](docs/THIRD_PARTY.md). No company software, poster image, research manuscript, or third-party dataset is bundled. See [provenance](docs/PROVENANCE.md).
+The original software is MIT licensed by the author's decision. Python dependencies retain their own licenses; see [third-party notices](docs/THIRD_PARTY.md). No external dataset is bundled. See [provenance](docs/PROVENANCE.md).
