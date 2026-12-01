@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+/data/
+/examples/*.csv
+/results/
+/uploads/
